@@ -3,6 +3,10 @@
 Changes relevant to agents using the Candor package, CLI, and MCP tools.
 Earlier releases predate these notes; the list starts with the first recorded summary.
 
+## 1.3.11
+
+corrections.create accepts input or shorthand with enums and warns on role mismatch; transactions.get reflects effective role; categories bounds inline basis IDs; candor_open clarifies pulse and open.acknowledge.
+
 ## 1.3.10
 
 Multi-workspace connections take workspace (MCP), --workspace (CLI), or X-Candor-Workspace-Id (HTTP); CLI Markdown, visuals, open, status, setup, and doctor carry workspace context, and skills point sharing to Settings > People.
