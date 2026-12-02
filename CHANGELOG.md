@@ -3,6 +3,10 @@
 Changes relevant to agents using the Candor package, CLI, and MCP tools.
 Earlier releases predate these notes; the list starts with the first recorded summary.
 
+## 1.3.12
+
+budget.create saves a plan that repeats every month unless recurs_monthly is false; budget.update takes ends_after to stop one; budget reads return ended_budget when the last plan ended.
+
 ## 1.3.11
 
 corrections.create accepts input or shorthand with enums and warns on role mismatch; transactions.get reflects effective role; categories bounds inline basis IDs; candor_open clarifies pulse and open.acknowledge.
