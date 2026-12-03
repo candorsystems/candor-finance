@@ -6,7 +6,7 @@
 
 **Short description:** Reach your money goals with your AI agent.
 
-**Description:** Candor is a personal finance app that helps you reach your money goals with ChatGPT, Claude, or the AI agent you already use. Your agent works from your real bank, card, loan, and investment accounts: it sets up goals and a budget with you, finds money you are losing to fees, price increases, or missed refunds, and remembers your plan and decisions between conversations. Candor reviews your spending, bills, debt, savings, and investments and tells your agent what's worth talking through and why. Candor never moves money.
+**Description:** Candor helps you reach your money goals with ChatGPT, Claude, or the AI agent you already use. It is the finance app your AI agent runs. Your agent sets up goals and a budget with you from your real bank, card, loan, and investment accounts, and keeps your plan and decisions between conversations. Candor reviews your records and notes and finds where you have the most to gain, with why it matters and the records behind it. Every figure comes from your records. Candor never moves money.
 
 **Pricing:** Free to try with your own transactions. The Personal plan connects your US banks, cards, and brokerages so everything comes in automatically.
 
@@ -14,7 +14,7 @@
 
 - Help me pay off my credit cards.
 - Where does my money go each month?
-- What should I know about my money this week?
+- Where do I have the most to gain?
 
 ## Service endpoints
 

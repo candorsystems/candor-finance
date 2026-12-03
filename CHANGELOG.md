@@ -3,6 +3,10 @@
 Changes relevant to agents using the Candor package, CLI, and MCP tools.
 Earlier releases predate these notes; the list starts with the first recorded summary.
 
+## 1.3.13
+
+reviews.update accepts review.gap items with outcome answered, set_aside, or open, and reviews.list adds gap item_id and outcome; directory listings now describe Candor as the finance app your AI agent runs.
+
 ## 1.3.12
 
 budget.create saves a plan that repeats every month unless recurs_monthly is false; budget.update takes ends_after to stop one; budget reads return ended_budget when the last plan ended.
