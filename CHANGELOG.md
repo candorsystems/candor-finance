@@ -3,6 +3,10 @@
 Changes relevant to agents using the Candor package, CLI, and MCP tools.
 Earlier releases predate these notes; the list starts with the first recorded summary.
 
+## 1.3.14
+
+Moves the Claude plugin icon to .claude-plugin/icon.png and spells out the https upload URL in the add-records upload example so directory scans pass without warnings; tools and skills are otherwise unchanged.
+
 ## 1.3.13
 
 reviews.update accepts review.gap items with outcome answered, set_aside, or open, and reviews.list adds gap item_id and outcome; directory listings now describe Candor as the finance app your AI agent runs.
