@@ -3,6 +3,10 @@
 Changes relevant to agents using the Candor package, CLI, and MCP tools.
 Earlier releases predate these notes; the list starts with the first recorded summary.
 
+## 1.3.15
+
+Openings surface review facts, missed recurring cycles, goal pace, failed bank attempts, and empty-source warnings; preferences.update records a check-in answer; better account-adding search and data.query, notes, and rules handling.
+
 ## 1.3.14
 
 Moves the Claude plugin icon to .claude-plugin/icon.png and spells out the https upload URL in the add-records upload example so directory scans pass without warnings; tools and skills are otherwise unchanged.
