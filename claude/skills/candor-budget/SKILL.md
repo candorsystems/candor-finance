@@ -1,9 +1,9 @@
 ---
 name: candor-budget
 description: "Shows where the person's money goes from their real records and saves a budget they can hold to, built from what they actually spend and fit to what they say, then keeps it current. Use when the person asks where their money goes, what they spend each month, how much they can save, why they are over this month, or wants a budget, a spending plan, or to change a budget line. For saving toward a specific goal, use candor-plan-a-goal."
-compatibility: Requires Candor CLI 0.3.165 or newer, or the Candor MCP server, and an authenticated Candor workspace.
+compatibility: Requires the Candor MCP server and an authenticated Candor workspace.
 metadata:
-  candor-package-version: "1.3.15"
+  candor-package-version: "1.3.19"
   author: Candor
   version: "0.3.0"
   candor-domain-id: budget
@@ -13,7 +13,7 @@ metadata:
 ---
 
 > The calls below are Candor MCP tool calls. Replace placeholders such as `TRANSACTION_ID` with values from earlier responses; where an `input` names an operation instead of showing an object, `candor_schema` lists its fields.
-> If Candor's MCP tools are not available, get started at [https://candor.money/START.md](https://candor.money/START.md).
+> If Candor's MCP tools are not available, ask the person to connect Candor in Claude using [candor.money/connect/claude](https://candor.money/connect/claude).
 
 # Budget
 

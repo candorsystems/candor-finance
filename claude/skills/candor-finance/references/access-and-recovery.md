@@ -4,9 +4,8 @@
 
 ## Candor tools are missing
 
-If no Candor tools are available in this session, send the person (or
-yourself, if you can install things) to `https://candor.money/START.md`. It
-has the connection details and package for every supported agent.
+If no Candor tools are available in this session, direct the person to
+`https://candor.money/connect/claude` so they can connect Candor in their client.
 
 ## The opening asks for an account step
 
@@ -50,6 +49,5 @@ which workspace they mean if the request is ambiguous.
 ## An outdated package
 
 A package behind the latest release needs no update. Only when the opening
-returns `agent_package_unsupported`, finish what still works, then run its
-`agent_package.update` next actions in order once the person agrees, and
+returns `agent_package_unsupported`, finish what still works, then share its `agent_package.update` steps once the person agrees, and
 reload or start a new session when told to.

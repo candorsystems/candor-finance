@@ -3,6 +3,22 @@
 Changes relevant to agents using the Candor package, CLI, and MCP tools.
 Earlier releases predate these notes; the list starts with the first recorded summary.
 
+## 1.3.19
+
+CLI openings show priorities. Spending separates funding and refunds. Link card payments. Check cash after bills. Compare plans and match invoices where eligible. Reports add charts and date checks. Claude omits START.md and CLI metadata.
+
+## 1.3.18
+
+MCP serves product-scoped skills. Tax payments, breakdowns, one_off, covers, external tables, Today tiles, redacted PDFs, CPA/estate briefs, and unified decisions with watches work across workspaces.
+
+## 1.3.17
+
+Native plugins add six workflows for eligible workspaces. Portfolio next_actions guide the review, and portfolio.xray shows the top ten underlying issuers across direct holdings and funds.
+
+## 1.3.16
+
+CLI Markdown for transactions.list renders counterparty history, unmatched label counts, caveats, and tags cleanly without generic truncation.
+
 ## 1.3.15
 
 Openings surface review facts, missed recurring cycles, goal pace, failed bank attempts, and empty-source warnings; preferences.update records a check-in answer; better account-adding search and data.query, notes, and rules handling.
