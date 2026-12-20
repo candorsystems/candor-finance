@@ -3,6 +3,22 @@
 Changes relevant to agents using the Candor package, CLI, and MCP tools.
 Earlier releases predate these notes; the list starts with the first recorded summary.
 
+## 1.3.23
+
+Agents see weekly findings, pending uploads, follow-up status and the evidence behind decisions. Personal adds income, retirement, home buying, cost of living and what-if measures. Cash flow includes debt payments.
+
+## 1.3.22
+
+Keep Personal workspaces from hand-rolling tax, loss-harvesting, or Monte Carlo math outside Candor, and mention saved reports only when sent or proposed.
+
+## 1.3.21
+
+Tax planning guidance covers remaining pre-tax contributions, the tax cost of selling during a downturn, all eight report templates and when to revisit decisions in Plan.
+
+## 1.3.20
+
+Agents can find and revise saved calculations, keep decision checks on the agreed terms and distinguish actual spending from the cost of a proposed change.
+
 ## 1.3.19
 
 CLI openings show priorities. Spending separates funding and refunds. Link card payments. Check cash after bills. Compare plans and match invoices where eligible. Reports add charts and date checks. Claude omits START.md and CLI metadata.
