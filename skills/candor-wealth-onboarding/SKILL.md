@@ -3,7 +3,7 @@ name: candor-wealth-onboarding
 description: "Shows what connected accounts already reveal about cash yield, fees, and concentration, then fills the Wealth records needed for the household's next question. Use when starting Candor Wealth, setting household rules, or adding tax records, paystubs, equity grants, insurance, or beneficiaries."
 compatibility: Requires Candor CLI 0.3.182 or newer, or the Candor MCP server, and an authenticated Candor Wealth workspace.
 metadata:
-  candor-package-version: "1.3.23"
+  candor-package-version: "1.3.24"
   author: Candor
   version: "0.3.0"
   candor-domain-id: wealth-onboarding

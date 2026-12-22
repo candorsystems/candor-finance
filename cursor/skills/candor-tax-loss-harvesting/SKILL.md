@@ -3,7 +3,7 @@ name: candor-tax-loss-harvesting
 description: "Runs lot-level tax-loss harvesting with cross-account 61-day wash-sale checks, suggests replacement ETFs to review, and records the agreed swap plan and tax-saving fund swaps report. Use when the person asks to harvest tax losses, check wash sales, or offset capital gains."
 compatibility: Requires Candor CLI 0.3.182 or newer, or the Candor MCP server, and an authenticated Candor Wealth workspace.
 metadata:
-  candor-package-version: "1.3.23"
+  candor-package-version: "1.3.24"
   author: Candor
   version: "0.3.0"
   candor-domain-id: tax-loss-harvesting

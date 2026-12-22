@@ -3,6 +3,10 @@
 Changes relevant to agents using the Candor package, CLI, and MCP tools.
 Earlier releases predate these notes; the list starts with the first recorded summary.
 
+## 1.3.24
+
+Uploads show when Candor is reading a file itself or holds what it found for the person to confirm, with the link to give them, so agents no longer map over it.
+
 ## 1.3.23
 
 Agents see weekly findings, pending uploads, follow-up status and the evidence behind decisions. Personal adds income, retirement, home buying, cost of living and what-if measures. Cash flow includes debt payments.

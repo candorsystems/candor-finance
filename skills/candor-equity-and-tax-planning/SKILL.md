@@ -3,7 +3,7 @@ name: candor-equity-and-tax-planning
 description: "Prepares upcoming RSU, ISO, or NSO vesting events and runs year-end tax optimization across federal and state projections, supplemental withholding shortfalls, safe-harbor quarterly payments, Roth conversions, IRMAA/NIIT/AMT cliffs, DAF stock gifting, and printable CPA tax briefs. Use when the person has an upcoming RSU vest, asks about stock options or AMT, wants year-end tax planning, asks how much to convert to Roth, or needs a CPA tax brief."
 compatibility: Requires Candor CLI 0.3.182 or newer, or the Candor MCP server, and an authenticated Candor Wealth workspace.
 metadata:
-  candor-package-version: "1.3.23"
+  candor-package-version: "1.3.24"
   author: Candor
   version: "0.3.0"
   candor-domain-id: equity-and-tax-planning
