@@ -3,7 +3,7 @@ name: candor-wealth-review
 description: "Runs a quarterly household wealth and Investment Policy Statement (IPS) review across portfolio allocation, concentration, fee drag, Wealth Radar signals, due decisions, lifetime simulation health, and advisor-fee scorecard. Use when the person asks for a quarterly wealth review, portfolio review, IPS checkup, advisor scorecard, estate brief, or to see how their household plan is holding up."
 compatibility: Requires Candor CLI 0.3.182 or newer, or the Candor MCP server, and an authenticated Candor Wealth workspace.
 metadata:
-  candor-package-version: "1.3.24"
+  candor-package-version: "1.3.26"
   author: Candor
   version: "0.3.0"
   candor-domain-id: wealth-review

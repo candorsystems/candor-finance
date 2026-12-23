@@ -3,6 +3,14 @@
 Changes relevant to agents using the Candor package, CLI, and MCP tools.
 Earlier releases predate these notes; the list starts with the first recorded summary.
 
+## 1.3.26
+
+Personal purchases mixed in with company records have their own category, personal_spending. Setting owner_draw on a record now counts it as owner pay.
+
+## 1.3.25
+
+Breakdown parts accept an explicit cashflow_role, down-payment measures bind by goal_key, radar findings label each impact by kind with separate totals, and saved measure watches support at_most ceilings.
+
 ## 1.3.24
 
 Uploads show when Candor is reading a file itself or holds what it found for the person to confirm, with the link to give them, so agents no longer map over it.

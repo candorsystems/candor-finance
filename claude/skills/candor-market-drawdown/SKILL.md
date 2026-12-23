@@ -3,7 +3,7 @@ name: candor-market-drawdown
 description: "Guides a calm, disciplined behavioral intervention during a market sell-off or when Candor's Panic Brake activates: resurfaces the person's signed Behavioral IPS crash protocol, quantifies the exact modeled tax bill of panic selling, checks cash runway and historical crash stress tests, and channels anxiety into opportunistic TLH or rebalancing instead of capitulation. Use when markets are down, Panic Brake is active, or the person asks whether to sell everything, go to cash, or pause investing during volatility."
 compatibility: Requires the Candor MCP server and an authenticated Candor workspace.
 metadata:
-  candor-package-version: "1.3.24"
+  candor-package-version: "1.3.26"
   author: Candor
   version: "0.3.0"
   candor-domain-id: market-drawdown

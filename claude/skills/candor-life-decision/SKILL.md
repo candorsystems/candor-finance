@@ -3,7 +3,7 @@ name: candor-life-decision
 description: "Compares a household's big decisions using recorded spending, household rules, tax estimates, and long-term scenarios. Use when choosing between job offers, buying a home, taking a career break, choosing workplace benefits, giving shares or cash, or planning around side income."
 compatibility: Requires the Candor MCP server and an authenticated Candor workspace.
 metadata:
-  candor-package-version: "1.3.24"
+  candor-package-version: "1.3.26"
   author: Candor
   version: "0.1.0"
   candor-domain-id: life-decision
