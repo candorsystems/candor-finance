@@ -3,6 +3,10 @@
 Changes relevant to agents using the Candor package, CLI, and MCP tools.
 Earlier releases predate these notes; the list starts with the first recorded summary.
 
+## 1.3.27
+
+CLI transaction tables show transfer pairing counterparts in Markdown, and the Candor skill description states workspace record updates and optional feedback clearly.
+
 ## 1.3.26
 
 Personal purchases mixed in with company records have their own category, personal_spending. Setting owner_draw on a record now counts it as owner pay.
