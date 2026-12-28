@@ -1,35 +1,61 @@
 # Candor Finance
 
-Candor helps you reach your money goals with Claude. It is the finance app your AI agent runs. Your agent sets up goals and a budget with you from your real bank, card, loan, and investment accounts, and keeps your plan and decisions between conversations. Candor reviews your records and notes and finds where you have the most to gain, with why it matters and the records behind it. Every figure comes from your records. Candor never moves money.
+“How much can I put toward my credit cards each month and still save for a
+home?” Ask Claude with Candor. Claude can use your income, bills, and
+spending to build a budget for both goals. Candor saves the plan, checks
+your progress, and shows which records explain a change.
 
 **[Start free](https://app.candor.money/signup)** ·
 [See how it works](https://candor.money) ·
 [Security](https://candor.money/security)
 
-- Free to try with your own transactions. The Personal plan connects your US banks, cards, and brokerages so everything comes in automatically.
-- Your data is not sold or used to train models.
-- Every action Claude takes is recorded with its reason.
+## What you can ask Claude
 
+- Help me pay off my credit cards.
+- Where does my money go each month?
+- How much of my portfolio depends on one company?
+
+## Personal and Candor Wealth
+
+Start with statements or exports. The Personal plan keeps US bank, card,
+loan, and investment accounts up to date with read-only connections.
+Candor reviews your records between chats to catch rising bills, duplicate
+charges, idle cash, and goals falling behind.
+
+Candor Wealth adds portfolio look-through, federal and state tax projections,
+withholding checks on pay and stock vests, and retirement planning. To check
+your exposure to one company, Claude combines direct shares with holdings
+inside covered ETFs and mutual funds. You see the holdings dates and which
+funds Claude could not check.
+
+Candor does not give investment recommendations, execute trades, or move money.
 Candor is not a licensed financial advisor, and what Claude tells you with it is not professional financial, investment, tax, or legal advice.
 
 ## Add Candor to Claude
 
-Install this plugin, then ask Claude about your money. Claude asks you to
-approve its access once, then takes its first look. The setup guide is at
-[candor.money/connect/claude](https://candor.money/connect/claude).
+In Claude Code, run the following command.
+
+```text
+/plugin install candor-finance --marketplace candorsystems/candor-finance
+```
+
+In Claude, install this plugin, sign in to Candor or create an account when
+prompted, approve Claude's access, and ask about your money. The setup guide is
+at [candor.money/connect/claude](https://candor.money/connect/claude).
 
 ## What stays true
 
-- **Candor never moves money.** Accounts connect read-only through a
-  bank-grade connection provider. Claude acts outside Candor only with
-  your okay.
-- **Figures come from your records.** Candor computes totals, budgets, and
-  goal paces from your accounts, so Claude isn't guessing a plausible
-  number.
-- **You can see what Claude did and why.** Every action is recorded with
-  its reason, and your plans and decisions stay saved when you switch agents.
-- **Your data isn't sold or used to train models.** No ads. You're the
-  customer. See [Privacy](https://candor.money/privacy).
+- **Financial connections are read-only.** Candor cannot move money, execute
+  trades, or change anything at a financial institution. Any budget, goal,
+  category, or note change Claude makes stays inside your private
+  Candor workspace.
+- **Figures come from your records.** Candor calculates totals, budgets, debt
+  payoff timelines, and goal paces from your accounts instead of guessing.
+- **Every action is logged with its reason.** You can see what Claude
+  read or changed in your workspace history, and your saved plans and decisions
+  carry forward across conversations.
+- **Your data is not sold or used to train models.** No ads. See
+  [Privacy](https://candor.money/privacy).
 
 ## What this plugin runs and sends
 

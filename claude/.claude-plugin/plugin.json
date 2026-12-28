@@ -1,8 +1,8 @@
 {
   "name": "candor-finance",
   "displayName": "Candor Finance",
-  "version": "1.3.27",
-  "description": "Reach your money goals with Claude: goals and a budget from your real accounts, and a review that finds where you have the most to gain.",
+  "version": "1.3.28",
+  "description": "Ask Claude where your money goes and how fast you can pay off debt. Candor builds a budget from your records, tracks your goals between chats, and flags changes. Candor Wealth adds portfolio, tax, and retirement planning.",
   "author": {
     "name": "Candor",
     "email": "support@candor.money",
@@ -21,6 +21,7 @@
     "personal-finance",
     "budgeting",
     "money-management",
-    "financial-planning"
+    "financial-planning",
+    "portfolio-analysis"
   ]
 }

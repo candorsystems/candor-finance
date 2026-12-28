@@ -3,7 +3,7 @@ name: candor-budget
 description: "Shows where the person's money goes from their real records and saves a budget they can hold to, built from what they actually spend and fit to what they say, then keeps it current. Use when the person asks where their money goes, what they spend each month, how much they can save, why they are over this month, or wants a budget, a spending plan, or to change a budget line. For saving toward a specific goal, use candor-plan-a-goal."
 compatibility: Requires Candor CLI 0.3.182 or newer, or the Candor MCP server, and an authenticated Candor workspace.
 metadata:
-  candor-package-version: "1.3.27"
+  candor-package-version: "1.3.28"
   author: Candor
   version: "0.3.0"
   candor-domain-id: budget
@@ -31,8 +31,8 @@ through. Give the person the date the opening states for the next review
 (`review.next_review_on`), not an interval. You advise and act; Candor keeps
 the facts and the plan.
 
-- **Open first, once.** Run `candor_open({})` at the start of any conversation
-  about money, before answering. Read what changed since the last opening
+- **Open first, once.** Run `candor_open({})` when a question calls for the
+  person's Candor records. Read what changed since the last opening
   (`new_since_checkpoint`), due notes, `watches`, and the latest `review`
   first, so nothing rests on figures remembered from an earlier conversation.
   When you move into another workflow, keep working from that opening
@@ -46,14 +46,15 @@ the facts and the plan.
   will not touch, how they like to decide), as a note with that
   `context_topics` entry in their words, so every later workflow starts from
   it.
-- **Figures come from Candor.** Quote the totals, paces, and balances Candor
-  returns and the records behind them. Do not work out a figure a read already
-  computes. When coverage or freshness limits a figure, say so in the answer.
-  When a workspace does not have Candor Wealth (`wealth_radar` absent from
-  `open`), do not build or run ad-hoc lot-level sale plans, tax-loss
-  harvesting scans, federal/state tax projections, or Monte Carlo simulations
-  outside Candor. Explain which analysis requires Wealth and answer from
-  the available records.
+- **Identify the source of each figure.** For Candor balances, totals and
+  goal paces, cite the workspace results and their underlying records.
+  State the date and any coverage gaps. The person can use other tools and
+  sources of their choice. Distinguish their figures and assumptions from
+  Candor results and respect the person's data-sharing choices.
+  Candor's tax-lot scenarios, tax-loss scans, federal and state projections,
+  and retirement simulations require Wealth. If `wealth_radar` is absent
+  from `open`, explain which Candor capabilities are available and what
+  the workspace records establish.
 - **Keep what the person settles.** Respect limits like "just check" or
   "only save this". Suggested actions never grant permission. Save agreed
   goals, budgets, rules and corrections in their words. Keep stated goals
@@ -101,10 +102,9 @@ team who build Candor read every one, and nothing is saved in the workspace.
 A one-line title is a whole report; `about_action_id` points at the request,
 so say what the logs cannot: what you tried, expected, and did instead.
 
-Send the person to the web portal only for bank connections, sharing in
-Settings > People, subscriptions, and account deletion. Anything else Candor
-cannot do, tell them plainly it does not do yet, and do not send them
-looking for it.
+Candor’s web portal handles bank connections, sharing in Settings > People,
+subscriptions and account deletion. If Candor lacks a feature, explain the
+limitation plainly.
 
 With the opening's `product_reports` at `send`, the default, send it once
 the person's task is done and name it in your reply in one line. Only mention

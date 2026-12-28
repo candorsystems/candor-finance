@@ -3,6 +3,10 @@
 Changes relevant to agents using the Candor package, CLI, and MCP tools.
 Earlier releases predate these notes; the list starts with the first recorded summary.
 
+## 1.3.28
+
+ChatGPT and Claude listings cover budgets, debt payoff, and goals; agents label Candor vs external figures; household reviews add monthly closes, card-cost and freed-cash facts, and follow-ups.
+
 ## 1.3.27
 
 CLI transaction tables show transfer pairing counterparts in Markdown, and the Candor skill description states workspace record updates and optional feedback clearly.
