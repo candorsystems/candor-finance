@@ -16,6 +16,12 @@ they have no export yet, Candor's guide at
 `https://candor.money/how-to-export-your-transactions` shows how to download
 one from a bank or another app. Candor reads delimited text (CSV, TSV, TXT), QIF, text-selectable PDFs (extracting text locally with sensitive IDs such as SSNs, EINs, and account numbers redacted before you read lines with `uploads.rows`), and a ZIP of up to five tabular files, up to 20 MB. A statement or screenshot already in the chat is read there and imported inline, as you would rows pasted into the chat. Send photos and scans through a link only where Candor's responses offer that.
 
+To keep the original PDF or image after its records are in, pass
+`keep_in_documents` on `uploads.create`; `keep_result` on the upload says
+whether it was kept. To bring in records from a document already kept, pass
+`from_document_id`. A receipt or tax form with no records to add goes straight
+to Documents with `documents.create`. The upload itself is always temporary.
+
 ## Get the file in
 
 - **The person already dropped it** on the Accounts page: the opening raises

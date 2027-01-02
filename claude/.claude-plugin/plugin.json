@@ -1,7 +1,7 @@
 {
   "name": "candor-finance",
   "displayName": "Candor Finance",
-  "version": "1.3.28",
+  "version": "1.3.29",
   "description": "Ask Claude where your money goes and how fast you can pay off debt. Candor builds a budget from your records, tracks your goals between chats, and flags changes. Candor Wealth adds portfolio, tax, and retirement planning.",
   "author": {
     "name": "Candor",

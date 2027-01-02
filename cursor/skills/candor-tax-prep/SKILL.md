@@ -3,13 +3,13 @@ name: candor-tax-prep
 description: "Gathers a tax year's records into a packet for the person's preparer or tax software: candidate records grouped and tagged, gaps and missing receipts listed, and the questions a preparer will ask. Use when the person says \"get my taxes ready\", \"what can I deduct\", \"pull my business expenses\", \"charitable donations\", \"medical expenses\", \"1099 income\", or asks what their accountant needs. It organizes records and never decides what is deductible."
 compatibility: Requires Candor CLI 0.3.182 or newer, or the Candor MCP server, and an authenticated Candor workspace.
 metadata:
-  candor-package-version: "1.3.28"
+  candor-package-version: "1.3.29"
   author: Candor
   version: "0.3.0"
   candor-domain-id: tax-prep
   candor-intents: taxes, tax prep, tax preparation, get my taxes ready, what can i deduct, deductions, business expenses, charitable donations, medical expenses, 1099 income, accountant, tax preparer, tax year, schedule c, estimated taxes
   candor-introduced-in: "2026-10-22"
-  candor-updated-in: "2026-12-07"
+  candor-updated-in: "2026-12-30"
 ---
 
 > The calls below are Candor MCP tool calls. Replace placeholders such as `TRANSACTION_ID` with values from earlier responses; where an `input` names an operation instead of showing an object, `candor_schema` lists its fields.
@@ -253,7 +253,10 @@ application with `candor_write({"operation":"rules.revert","reason":"Undo the ru
 `candor_get({"operation":"transactions.get","reason":"Read the transaction in question","args":{"transaction_id":"TRANSACTION_ID"}})` before you rely on it.
 
 **6. Write the packet.** See [the packet](references/packet.md) for the
-format. Save the open questions and missing receipts as a note tagged
+format. Look for receipts and forms already kept in Documents before calling
+one missing, and keep the ones the person hands you
+([supporting documents](references/packet.md#supporting-documents)). Save the
+open questions and missing receipts as a note tagged
 `current_financial_situation`, so the next conversation picks them up.
 
 **7. Point them to the export.** The person downloads their records from

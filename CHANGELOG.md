@@ -3,6 +3,10 @@
 Changes relevant to agents using the Candor package, CLI, and MCP tools.
 Earlier releases predate these notes; the list starts with the first recorded summary.
 
+## 1.3.29
+
+Agents can keep receipts, tax forms, and other PDFs or images in Candor, read their text, and attach them to a report for an accountant.
+
 ## 1.3.28
 
 ChatGPT and Claude listings cover budgets, debt payoff, and goals; agents label Candor vs external figures; household reviews add monthly closes, card-cost and freed-cash facts, and follow-ups.

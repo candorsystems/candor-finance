@@ -3,12 +3,12 @@ name: candor-finance
 description: "Opens and updates the person's Candor workspace (reads balances, spending, and reviews; saves imports, rules, budgets, goals, notes, and reports; sends optional product feedback per workspace settings) and routes to Candor workflows. Use when the person asks about their money, spending, balances, bills, debts, goals, or plans, or any life decision involving money, when no narrower Candor skill fits."
 compatibility: Requires the Candor MCP server and an authenticated Candor workspace.
 metadata:
-  candor-package-version: "1.3.28"
+  candor-package-version: "1.3.29"
   author: Candor
   version: "0.3.0"
-  candor-skill-version: "2026-12-23"
+  candor-skill-version: "2026-12-30"
   candor-introduced-in: "2026-07-23"
-  candor-updated-in: "2026-12-23"
+  candor-updated-in: "2026-12-30"
 ---
 
 ## Candor tools

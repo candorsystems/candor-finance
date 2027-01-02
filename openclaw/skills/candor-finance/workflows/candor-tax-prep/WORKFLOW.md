@@ -86,7 +86,10 @@ application with `candor rules revert APPLICATION_ID --reason "Undo the rule on 
 `candor transactions get TRANSACTION_ID --reason "Read the transaction in question"` before you rely on it.
 
 **6. Write the packet.** See [the packet](references/packet.md) for the
-format. Save the open questions and missing receipts as a note tagged
+format. Look for receipts and forms already kept in Documents before calling
+one missing, and keep the ones the person hands you
+([supporting documents](references/packet.md#supporting-documents)). Save the
+open questions and missing receipts as a note tagged
 `current_financial_situation`, so the next conversation picks them up.
 
 **7. Point them to the export.** The person downloads their records from
